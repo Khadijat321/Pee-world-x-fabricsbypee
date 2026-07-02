@@ -1,5 +1,4 @@
-   <script>
-        // Product Data
+ // Product Data
         const products = [
             {
                 id: 1,
@@ -275,4 +274,3 @@
         // Initialize
         renderProducts();
         updateCart();
-    </script>
